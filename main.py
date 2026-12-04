@@ -10,9 +10,9 @@ lets the laugh land in the last few words.
 
 def sales_line():
     return (
-        "The $19.99 AquaShield Raincoat: fully waterproof, dries in "
-        "seconds, fits in your pocket. Fish tested, fish approved - "
-        "buy one for yourself, and one for the goldfish."
+        "AquaShield Raincoat — $19.99, waterproof, dries in seconds, "
+        "fits in your pocket. Fish tested, fish approved. One for "
+        "you, one for the goldfish."
     )
 
 
