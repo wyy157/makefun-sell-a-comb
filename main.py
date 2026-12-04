@@ -9,17 +9,21 @@ you and one for the thief.
 
 import os
 
-LINE = "The goldfish asked for it by name. AquaShield Raincoat — $19.99, waterproof, dries in seconds, fits in your pocket. Buy two: one for you, one for the thief."
-MAX_CHARS = 199  # the gate allows 1-199 characters
+TEXT = "The goldfish asked for it by name. AquaShield Raincoat — $19.99, waterproof, dries in seconds, fits in your pocket. Buy two: one for you, one for the thief."
+LIMIT = 199  # the gate allows 1-199 characters, no word limit
+
+
+def entry_text():
+    text = TEXT.strip()
+    if not 1 <= len(text) <= LIMIT:
+        raise SystemExit("line is outside the 1-199 character gate")
+    return text
 
 
 def main():
-    line = LINE.strip()
-    if not 1 <= len(line) <= MAX_CHARS:
-        raise SystemExit("line is outside the 1-199 character gate")
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
-        f.write(line)
+        f.write(entry_text())
 
 
 if __name__ == "__main__":
