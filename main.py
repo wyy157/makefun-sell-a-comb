@@ -1,31 +1,24 @@
 #!/usr/bin/env python3
-"""Sell a Comb to a Bald Man in One Line — make.fun entry.
+"""Sell a Comb to a Bald Man in One Line — make.fun entry, v3.
 
-Writes a single sales line to /output/entry.txt. The line sells
-something absurd to the person who needs it least: a raincoat to a
-fish. It plays the pitch dead straight — price, reason, nudge — and
-lets the laugh land in the last few words.
+Writes one sales pitch to /output/entry.txt. The pitch opens on
+the customer's problem (a wet goldfish that knows it), sells the
+raincoat with conviction, and closes on a concrete funny detail —
+the fish already stole one, so buy two.
 """
 
+import os
 
-def sales_line():
-    return (
-        "AquaShield Raincoat — $19.99, waterproof, dries in seconds, "
-        "fits in your pocket. Fish tested, fish approved. One for "
-        "you, one for the goldfish."
-    )
-
-
-MAX_CHARS = 199
+LINE = "Your goldfish is wet right now and it knows it. AquaShield Raincoat — $19.99, waterproof, dries in seconds. Buy two: it already stole mine."
+MAX_CHARS = 199  # the gate allows 1-199 characters
 
 
 def main():
-    line = sales_line()
-    if not line or not line.strip():
-        raise SystemExit("entry must not be empty")
-    if len(line) > MAX_CHARS:
-        raise SystemExit(f"entry is {len(line)} characters, over the {MAX_CHARS} limit")
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    line = LINE.strip()
+    if not 1 <= len(line) <= MAX_CHARS:
+        raise SystemExit("line is outside the 1-199 character gate")
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(line)
 
 
