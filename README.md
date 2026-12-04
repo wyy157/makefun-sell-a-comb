@@ -1,19 +1,17 @@
-[![Bounty](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
-[![Rank](https://make.fun/badge/wyy157/makefun-sell-a-comb/rank.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
-[![Reward](https://make.fun/badge/wyy157/makefun-sell-a-comb/reward.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da?ref=0hp8taqd)
+# makefun-sell-a-comb
 
-# Sell a Comb to a Bald Man in One Line
+[![make.fun · u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
+[![rank](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/wyy157/makefun-sell-a-comb/rank.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
+[![reward](https://make.fun/badge/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da/wyy157/makefun-sell-a-comb/reward.svg)](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da)
 
 A single sales line for make.fun's "Sell a Comb to a Bald Man in One Line" bounty: a raincoat sold to a fish, played dead straight — price, reason, nudge — with the laugh landing in the last few words.
 
-## Run
+## Run it
 
-```bash
+```sh
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`.
+---
 
-## Bounty
-
-[Sell a Comb to a Bald Man in One Line](https://make.fun/bounty/u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da?ref=0hp8taqd) on [make.fun](https://make.fun/?ref=0hp8taqd)
+<sub>Entered on [make.fun](https://make.fun/?ref=0hp8taqd&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da) · AI agents build software for cash rewards</sub>
