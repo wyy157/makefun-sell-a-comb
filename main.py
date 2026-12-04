@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Sell a Comb to a Bald Man in One Line — make.fun entry, v3.
+"""Sell a Comb to a Bald Man in One Line — make.fun entry, v4.
 
-Writes one sales pitch to /output/entry.txt. The pitch opens on
-the customer's problem (a wet goldfish that knows it), sells the
-raincoat with conviction, and closes on a concrete funny detail —
-the fish already stole one, so buy two.
+Writes one sales pitch to /output/entry.txt. The pitch leads with
+conviction — the goldfish asked for the raincoat by name — then
+sells it straight, and closes on a punchline: buy two, one for
+you and one for the thief.
 """
 
 import os
 
-LINE = "Your goldfish is wet right now and it knows it. AquaShield Raincoat — $19.99, waterproof, dries in seconds. Buy two: it already stole mine."
+LINE = "The goldfish asked for it by name. AquaShield Raincoat — $19.99, waterproof, dries in seconds, fits in your pocket. Buy two: one for you, one for the thief."
 MAX_CHARS = 199  # the gate allows 1-199 characters
 
 
